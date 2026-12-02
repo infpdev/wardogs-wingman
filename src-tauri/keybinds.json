@@ -1,0 +1,22 @@
+{
+  "keys": {
+    "collective_raise": "w",
+    "logi_mech": "F12",
+    "logi_build": "F9",
+    "logi_fuel": "F11",
+    "forward_cancel_1": "s",
+    "forward_modifier": "Alt",
+    "bob_modifier": "Alt",
+    "logi_menu": "b",
+    "deposit": "f",
+    "forward": "w",
+    "logi_ammo": "F10",
+    "forward_cancel_2": "s"
+  },
+  "mouse_buttons": {
+    "primary_use": "LeftMouseButton"
+  },
+  "settings": {
+    "buy_twice": false
+  }
+}

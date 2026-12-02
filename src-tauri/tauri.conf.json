@@ -1,0 +1,59 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Wingman",
+  "version": "1.0.0",
+  "identifier": "com.infpdev.wingman",
+  "build": {
+    "beforeDevCommand": "bun run dev",
+    "devUrl": "http://localhost:3000",
+    "beforeBuildCommand": "bun run build",
+    "frontendDist": "../dist",
+    "removeUnusedCommands": true
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Wingman",
+        "width": 1184,
+        "height": 666,
+        "decorations": false,
+        "transparent": true,
+        "noRedirectionBitmap": true,
+        "center": true,
+        "resizable": false,
+        "maximizable": false,
+        "visible": false,
+        "focus": false
+      },
+      {
+        "label": "overlay",
+        "title": "Wingman Overlay",
+        "width": 360,
+        "height": 176,
+        "decorations": false,
+        "transparent": true,
+        "shadow": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "focus": false,
+        "resizable": false,
+        "maximizable": false,
+        "visible": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}
