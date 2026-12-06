@@ -184,6 +184,9 @@ Purchase **Build**, **Ammo**, **Fuel**, or **Mechanical** pallets using configur
 
 **Example:** If your **Build** key is `F9`, press `F9` to purchase a Build pallet. If your **Ammo** key is `F10`, press `F10` to purchase an Ammo pallet. If you're driving a Ural and need two Build pallets, enable **Buy Twice** and press `F9` once.
 
+> [!WARNING]
+> Due to a known issue, the first logistics purchase of each match may fail. If the pallet isn't purchased, simply press the corresponding function key again.
+
 ### Keybinds
 
 Although keybinds are configurable, changing them is not recommended unless you have a specific reason. Each keybind should match the corresponding control in WARDOGS; otherwise, Wingman may hold down the wrong key.

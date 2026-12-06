@@ -9,7 +9,7 @@ use crate::{
     input::{
         core::{
             event::{KeyEvent, KeyState},
-            key::{named_key_to_scancode, ScanCode},
+            key::{ScanCode, named_key_to_scancode},
             registry::{register_scancode_handler, unregister_scancode_callback},
         },
         platform::injector::{key_tap, mouse_click},
@@ -18,7 +18,6 @@ use crate::{
 
 const DELAY: Duration = Duration::from_millis(100);
 static BUY_TWICE: AtomicBool = AtomicBool::new(false);
-static FIRST_PURCHASE: AtomicBool = AtomicBool::new(true);
 
 fn tap(key: ScanCode) -> Result<(), String> {
     key_tap(key)
@@ -40,14 +39,6 @@ fn buy_logistics(logi_type: &'static str) {
             // Open logistics menu.
             tap(b)?;
             thread::sleep(DELAY);
-
-            if FIRST_PURCHASE.swap(false, Ordering::Relaxed) {
-                thread::sleep(DELAY * 5);
-                tap(escape)?;
-                thread::sleep(DELAY * 5);
-                tap(b)?;
-                thread::sleep(DELAY * 5);
-            }
 
             fn buy_logi(logi_type: &'static str, e: ScanCode) -> Result<(), String> {
                 mouse_click(950, 539)?;
@@ -78,9 +69,9 @@ fn buy_logistics(logi_type: &'static str) {
             }
 
             // Close menus.
-            // tap(escape)?;
-            thread::sleep(DELAY);
+            // thread::sleep(DELAY);
 
+            tap(escape)?;
             tap(escape)?;
 
             Ok(())

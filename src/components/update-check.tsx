@@ -81,7 +81,7 @@ export function UpdateCheck() {
       const history = parseVersionHistory(await response.json())
       const newerVersions = history
         .filter(([version]) => compareVersions(version, current) > 0)
-        .sort(([left], [right]) => compareVersions(left, right))
+        .sort(([left], [right]) => compareVersions(right, left))
 
       return newerVersions.length
         ? ({ kind: "available", current, versions: newerVersions } as const)
