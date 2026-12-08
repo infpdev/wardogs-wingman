@@ -4,9 +4,9 @@
 
 <h1 align="center">Wingman</h1>
 
-![GitHub release](https://img.shields.io/github/v/release/infpdev/wardogs-wingman?style=for-the-badge)
-![GitHub downloads](https://img.shields.io/github/downloads/infpdev/wardogs-wingman/total?style=for-the-badge)
-![Platform](https://img.shields.io/badge/platform-Windows-blue?style=for-the-badge)
+[![GitHub release](https://img.shields.io/github/v/release/infpdev/wardogs-wingman?style=for-the-badge)](https://github.com/infpdev/wardogs-wingman/releases)
+[![GitHub downloads](https://img.shields.io/github/downloads/infpdev/wardogs-wingman/total?style=for-the-badge)](https://github.com/infpdev/wardogs-wingman/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows-blue?style=for-the-badge)]()
 
 ## Why Wingman?
 

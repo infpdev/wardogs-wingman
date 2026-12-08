@@ -1,6 +1,9 @@
 {
   "1.0.1": {
-    "whatsNew": ["Removed the experimental logistics purchase workaround."]
+    "whatsNew": [
+      "Removed the experimental logistics purchase workaround.",
+      "Focus Wardogs immediately if it is running, instead of waiting for Wingman to initialize."
+    ]
   },
   "1.0.0": {
     "whatsNew": ["Initial release of Wingman."]

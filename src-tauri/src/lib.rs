@@ -165,9 +165,9 @@ fn show_main_window(app: tauri::AppHandle) -> Result<(), String> {
     // Minimize before changing focusability or showing.
     main_window.minimize().map_err(|error| error.to_string())?;
 
-    if let Err(error) = wardogs::wardogs::focus_wardogs() {
-        eprintln!("Failed to focus Wardogs during startup: {}", error);
-    }
+    // if let Err(error) = wardogs::wardogs::focus_wardogs() {
+    //     eprintln!("Failed to focus Wardogs during startup: {}", error);
+    // }
 
     // main_window
     //     .set_focusable(false)

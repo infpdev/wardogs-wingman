@@ -1,6 +1,6 @@
 
 #define MyAppName "Wingman"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.0.1"
 #define MyAppPublisher "infpdev"
 #define MyAppURL "https://github.com/infpdev/wardogs-wingman"
 #define MyAppExeName "Wingman.exe"
