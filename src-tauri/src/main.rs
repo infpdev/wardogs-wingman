@@ -1,12 +1,16 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
-use wingman::{eprintln, println};
+use wingman::{eprintln, println, wardogs::wardogs::focus_wardogs};
 
 fn main() {
     let log_path = std::path::PathBuf::from("wingman.log");
 
     if let Err(error) = wingman::logging::init(&log_path) {
         eprintln!("Logger initialization failed: {}", error);
+    }
+
+    if let Err(error) = focus_wardogs() {
+        eprintln!("Failed to focus Wardogs: {}", error);
     }
 
     let config_path = std::path::PathBuf::from("keybinds.json");
